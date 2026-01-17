@@ -1,19 +1,24 @@
 # Magic Bundle Nodes
-Blender 5 introduced Bundle nodes, which helps a lot to organizing our node trees. 
+
+### Compatible with Blender 4.5+
+
+Blender 5 introduced Bundle nodes, which helps a lot organizing our node trees. (In Blender 4.5, MBN will set only Group Input nodes) 
 
 The only problem is to set them up. It is a real pain to connect each socket one by one.
 
-MBN will do it for you with just one click, saving a lot of time to spend in create instead of set up things. It will use inputs (Ctrl+R) or outputs (Ctrl+Shift+R) from selected nodes automatically.
+MBN will do it for you with just one click, saving a lot of time to spend in create instead of wiring things up. It will use inputs (Ctrl+R) or outputs (Ctrl+Shift+Alt+R) from selected nodes automatically.
 
 ## From Inputs
 All unconnected inputs will be connected to Group Input or to Object Modifier inside a new Panel, and set up a new Combine and Separate Bundle with them. In case of inputs with Curves and Drivers, MBN will create and update them conveniently, so you don't have to worry about them.
 
 ### Settings
+- **Enable options**: Enabled, a new MBN Panel with a selected nodes list will appear. Select (in the list) any node to show its inputs. You can rename or skip any input individually. The list is updated through mouse events (just move it over any panel to refresh). Note that this setting has at least 2 limitations: 1. Only works with 1 Node Editor window visible. 2. Undo actions may cause Blender to crash.
+
 - **Add all inputs**: Some nodes will show inputs and hide others based on its settings. By default only active inputs will be processed, enabled will add both active and inactive inputs to the Bundle.
 
 - **Add Texture Vector inputs**: By default Vector inputs are skipped, enabled will add them too.
 
-- **Use only 1 panel**: By default a new Panel will be added each time, enabled it will use the first one it creates.
+- **Use only 1 panel**: By default a new Panel will be added each time, enabled it will use the first one it creates. It has Ctrl+Shift+R assigned as Hotkey, to enable/disable it conveniently.
 
 - **Enable uppercase Panel names**: By default Panel names will use uppercase, disabled it will use it as it is.
 
