@@ -2,18 +2,17 @@
 
 ### Compatible with Blender 4.5+
 
-Blender 5 introduced Bundle nodes, which helps a lot organizing our node trees. (In Blender 4.5, MBN will set only Group Input nodes) 
+Blender 5 introduced Bundle nodes, which helps a lot to organizing our node trees. 
 
 The only problem is to set them up. It is a real pain to connect each socket one by one.
 
-MBN will do it for you with just one click, saving a lot of time to spend in create instead of wiring things up. It will use inputs (Ctrl+R) or outputs (Ctrl+Shift+Alt+R) from selected nodes automatically.
+MBN will do it for you with just one click, saving a lot of time to spend in create instead of set up things. Use Inputs (Ctrl+R), Only Panels (Alt+Shift+R) or Outputs (Ctrl+Alt+R) from selected nodes automatically. "Use only 1 panel" option is really useful, and you can enable/disable it by pressing Ctrl+Shift+R.
 
 ## From Inputs
+From Inputs
 All unconnected inputs will be connected to Group Input or to Object Modifier inside a new Panel, and set up a new Combine and Separate Bundle with them. In case of inputs with Curves and Drivers, MBN will create and update them conveniently, so you don't have to worry about them.
 
 ### Settings
-- **Enable options**: Enabled, a new MBN Panel with a selected nodes list will appear. Select (in the list) any node to show its inputs. You can rename or skip any input individually. The list is updated through mouse events (just move it over any panel to refresh). Note that this setting has at least 2 limitations: 1. Only works with 1 Node Editor window visible. 2. Undo actions may cause Blender to crash.
-
 - **Add all inputs**: Some nodes will show inputs and hide others based on its settings. By default only active inputs will be processed, enabled will add both active and inactive inputs to the Bundle.
 
 - **Add Texture Vector inputs**: By default Vector inputs are skipped, enabled will add them too.
@@ -26,9 +25,17 @@ All unconnected inputs will be connected to Group Input or to Object Modifier in
 
 - **Enable custom names**: Set the name for new Bundle nodes and Panels. This is mandatory over Use Frame's name setting.
 
+- **Enable input options**: Enabled, a new MBN Panel with a list of your selected nodes will appear. Select (in the list) any node to show its inputs. You can rename and skip any input individually. The list is updated through mouse events (just move it over any panel).
+
+Note that "Enable input options" has at least 2 limitations:
+   - Only works with 1 Node Editor window visible.
+   - Undo actions may cause Blender to crash
+
 - **Enable recursive groups**: EXPERIMENTAL! When a selected node is a group, MBN will disable all suitable inputs and add a Bundle one. It will connect the new Bundle node to it, and inside the group it will replace all links at once. It will preserve both keyframes and drivers, and it will fix old inputs if they exist.
 
 ## From Outputs
 All outputs will be connected to a new Combine Bundle node, and its output to a new Separate Bundle node.
 
 - **Only connected outputs**: Set up a new Combine and Separate Bundle only with already connected outputs. 
+
+- **Add all outputs**: Some nodes will show outputs and hide others based on its settings. By default only active outputs will be processed, enabled will add both active and inactive outputs to the Bundle.
