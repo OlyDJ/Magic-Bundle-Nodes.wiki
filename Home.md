@@ -27,11 +27,11 @@ All unconnected inputs will be connected to Group Input or to Object Modifier in
 
 - **Enable input options**: Enabled, a new MBN Panel with a list of your selected nodes will appear. Select (in the list) any node to show its inputs. You can rename and skip any input individually. The list is updated through mouse events (just move it over any panel).
 
-Note that "Enable input options" has at least 2 limitations:
-   - Only works with 1 Node Editor window visible.
-   - Undo actions may cause Blender to crash
-
 - **Enable recursive groups**: EXPERIMENTAL! When a selected node is a group, MBN will disable all suitable inputs and add a Bundle one. It will connect the new Bundle node to it, and inside the group it will replace all links at once. It will preserve both keyframes and drivers, and it will fix old inputs if they exist.
+
+**Note** that _"Enable input options"_ has at least 2 limitations:
+Only works with 1 Node Editor window visible.
+Undo actions may cause Blender to crash
 
 ## From Outputs
 All outputs will be connected to a new Combine Bundle node, and its output to a new Separate Bundle node.
