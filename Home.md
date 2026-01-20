@@ -39,3 +39,7 @@ All outputs will be connected to a new Combine Bundle node, and its output to a 
 - **Only connected outputs**: Set up a new Combine and Separate Bundle only with already connected outputs. 
 
 - **Add all outputs**: Some nodes will show outputs and hide others based on its settings. By default only active outputs will be processed, enabled will add both active and inactive outputs to the Bundle.
+
+
+# Links
+[Changelog](https://github.com/OlyDJ/Magic-Bundle-Nodes/wiki/Changelog)
