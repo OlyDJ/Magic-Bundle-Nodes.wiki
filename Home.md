@@ -1,5 +1,5 @@
 <img width="3840" height="1257" alt="Logo_2_4k_8b" src="https://github.com/user-attachments/assets/52975c3a-c036-4fcd-99c0-2b40244eaf06" />
-<img width="1920" height="450" alt="Logo_2_1080p" src="https://github.com/user-attachments/assets/1a81a791-33a4-47c4-8ac5-96167d4b706b" />
+<img width="1920" height="250" alt="Logo_2_1080p" src="https://github.com/user-attachments/assets/1a81a791-33a4-47c4-8ac5-96167d4b706b" />
 
 ### Compatible with Blender 4.5 and 5.x
 
