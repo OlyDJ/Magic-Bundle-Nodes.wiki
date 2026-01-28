@@ -88,4 +88,6 @@ Designed to integrate seamlessly into Blender’s native node workflow, Magic Bu
 
 
 # Links
+[Video Tutorial](https://youtu.be/znKz9zoyG4g)
+[Tutorial](https://github.com/OlyDJ/Magic-Bundle-Nodes/wiki/Tutorial)
 [Changelog](https://github.com/OlyDJ/Magic-Bundle-Nodes/wiki/Changelog)
