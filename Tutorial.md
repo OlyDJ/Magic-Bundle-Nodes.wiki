@@ -2,6 +2,8 @@
 
 1 - Select your desired nodes.
 
+![wiki_tut_01](https://github.com/user-attachments/assets/4a0a882a-3c81-4486-a419-a305271d34af)
+
 2.A - Press Ctrl + R to automatically create a new panel in Group Input node, a Combine Bundle node and a Separate Bundle node.
 
 or
