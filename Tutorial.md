@@ -6,6 +6,8 @@
 
 2.A - Press Ctrl + R to automatically create a new panel in Group Input node, a Combine Bundle node and a Separate Bundle node.
 
+![wiki_tut_02](https://github.com/user-attachments/assets/40c2ed95-e4ab-4a98-9428-44d883f97e0e)
+
 or
 
 2.B - Press Shift + R to show "Inputs Options" before creating a new panel in Group Input node, a Combine Bundle node and a Separate Bundle node.
