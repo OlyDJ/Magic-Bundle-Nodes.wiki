@@ -10,6 +10,7 @@ MBN is built around three core functions:
 - Create Panels from selected nodes inputs.
 
 In Blender 5.x, all three functions are available.
+
 In Blender 4.5, where Bundle nodes do not exist, only "Create Panels" workflow is available.
 
 Inputs can be enabled, disabled, and renamed individually. Vector inputs can be automatically separated into channels, allowing per-channel control and naming (MBN creates a Combine XYZ node, connects it to the input, and includes it in the batch process). Inputs using Curves or Drivers are created and updated automatically.
@@ -17,9 +18,10 @@ Inputs can be enabled, disabled, and renamed individually. Vector inputs can be 
 
 # Reusing Existing Bundle Nodes
 
-When creating Bundles, MBN supports reusing existing nodes instead of creating new ones.
-This behavior is inspired by Blender’s Parent Object workflow:
+When creating Bundles, MBN supports reusing existing nodes instead of creating new ones. This behavior is inspired by Blender’s Parent Object workflow:
+
 If a Combine Bundle node is selected as the last selected node, MBN will reuse both the node and its Panel.
+
 If a Separate Bundle node is selected as the last selected node, MBN will reuse its Panel, its linked Combine node, and the Separate node itself.
 
 This allows you to extend or modify existing Bundle setups without recreating them.
@@ -49,22 +51,35 @@ Creates a new Panel and adds all unconnected inputs to it without using Bundle n
 # Features
 
 - One-click node organization
+
 - Panel creation from inputs or outputs
+
 - Full Bundle node automation (Blender 5.x)
+
 - Blender 4.5 compatible workflow without Bundles
+
 - Per-input enable/disable and renaming
+
 - Automatic Vector input channel separation
+
 - Curve and Driver preservation
+
 - Reuse existing Bundle and Panel setups
+
 - Experimental recursive Group support
 
 # Settings Overview
 
 - Add all inputs / outputs: Includes inactive sockets
+
 - Add Texture Vector inputs: Includes Vector inputs (disabled by default)
+
 - Only connected outputs: Processes only already connected outputs
+
 - Uppercase Panel names: Toggle automatic uppercase naming
+
 - Use Frame name: Uses the parent Frame’s name for new Panels
+
 - Recursive Groups (Experimental): Replaces multiple group inputs with a single Bundle while preserving links, keyframes, and drivers
 
 Designed to integrate seamlessly into Blender’s native node workflow, Magic Bundle Nodes provides a consistent experience across Blender versions while unlocking the full power of Bundle nodes in Blender 5.x.
