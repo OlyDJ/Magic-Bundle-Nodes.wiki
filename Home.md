@@ -1,4 +1,5 @@
-# Magic Bundle Nodes
+<img width="3840" height="1257" alt="Logo_2_4k_8b" src="https://github.com/user-attachments/assets/52975c3a-c036-4fcd-99c0-2b40244eaf06" />
+
 ### Compatible with Blender 4.5 and 5.x
 
 Magic Bundle Nodes (MBN) accelerates node workflows by automating the creation and organization of Panels and Bundle nodes.
