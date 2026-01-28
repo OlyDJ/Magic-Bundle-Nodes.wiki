@@ -29,17 +29,21 @@ This allows you to extend or modify existing Bundle setups without recreating th
 ## From Inputs (Blender 5.x)
 
 Ctrl + R / Shift + R (Inputs Options)
+
 All unconnected inputs are first organized into a new Panel in Group Input, and then connected to newly created Combine and Separate Bundle nodes.
 
 ## From Outputs (Blender 5.x)
 
 Ctrl + Shift + R
+
 All outputs are connected to a new Combine Bundle node, whose output is linked to a new Separate Bundle node.
 
 ## Create Panels (Blender 4.5 & 5.x)
 
 OSKey + R / OSKey + Shift + R (Blender 5.x)
+
 Ctrl + R / Shift + R (Blender 4.5)
+
 Creates a new Panel and adds all unconnected inputs to it without using Bundle nodes. This is the only available workflow in Blender 4.5, and it serves as the base step for Bundle creation in Blender 5.x.
 
 # Features
