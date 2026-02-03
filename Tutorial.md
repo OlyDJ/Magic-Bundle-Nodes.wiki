@@ -1,3 +1,7 @@
+# Note
+
+I recommend to place the cursor where you want to be before execute any command. 
+
 # Create Bundle from Inputs (Blender 5.x)
 
 1 - Select your desired nodes.
