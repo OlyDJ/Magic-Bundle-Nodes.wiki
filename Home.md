@@ -71,7 +71,19 @@ Creates a new Panel and adds all unconnected inputs to it without using Bundle n
 
 - Experimental recursive Group support
 
+- Reroutes creation between nodes
+
+- Reroutes enabling/disabling labels, with automatic naming
+
+- Nodes navigation following their links
+
+- Automatic Frames random coloring
+
+- Automatic Frames labels size
+
 # Settings Overview
+
+- Sort nodes by position: Sort selected nodes by their positions respect of each other
 
 - Add all inputs / outputs: Includes inactive sockets
 
@@ -84,6 +96,13 @@ Creates a new Panel and adds all unconnected inputs to it without using Bundle n
 - Use Frame name: Uses the parent Frame’s name for new Panels
 
 - Recursive Groups (Experimental): Replaces multiple group inputs with a single Bundle while preserving links, keyframes, and drivers
+
+- Create Reroutes: Create Reroutes between selected nodes and Group Input / Modifier
+
+- Follow Links: Nodes navigation following their links
+
+- Set random colors: Frame random coloring
+
 
 Designed to integrate seamlessly into Blender’s native node workflow, Magic Bundle Nodes provides a consistent experience across Blender versions while unlocking the full power of Bundle nodes in Blender 5.x.
 
