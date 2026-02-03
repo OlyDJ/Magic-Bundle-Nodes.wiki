@@ -1,3 +1,19 @@
+# v1.4.0
+
+- Added: "Sort Nodes by Position". When enabled, MBN will sort selected nodes from left to right, and if a node has another one above/below it, from top to bottom.
+- Added: "Nodes Tolerance". When sorting nodes, MBN relies on their positions. Useful in case of incorrect node order. If nodes are too close to each other, set a lower value. Otherwise, set a higher value.
+- Added: New "Extras" panel. Next new features are located here.
+- Added: "Create Reroutes". When enabled, MBN will create 3 reroutes: the first one next to its input, the second next to the first reroute, and the last one before the selected node. You will end up moving the second reroute, third reroute, and Separate Bundle node (instead of just the Separate node). If the mode is "Create Panels", you will end up moving the second and third reroutes.
+- Added: "Add Reroute Labels". When enabled, all reroutes will show their labels (input names).
+- Added: "Follow Links". Shortcuts: ALT + LEFT_ARROW: Backwards – ALT + RIGHT_ARROW: Forwards. Select a node and press the Next or Previous button to center the next or previous linked node. If a node has different inputs/outputs, a list will be shown to select the desired one. If an input has more than one link, you will be able to select which link to follow. Kind of silly, but it turns out that I use it more than I thought.
+- Added: "Random Frame Colors". Set random colors to frames.
+- Added: "All Frames". When enabled, all frames will change their color. Otherwise, only frames that have "Use Custom Color" disabled will change their color.
+- Added: "Enable Label Size". When enabled, all frames will change their label size to the selected value.
+- Added: "Label Size". Set the size of frame labels.
+- Fixed 2 socket types where the icon was wrong.
+- Code improvements.
+
+
 # v1.3.0
 
 - Geometry, Shader, and Compositing nodes fully supported (fixed some bugs).
