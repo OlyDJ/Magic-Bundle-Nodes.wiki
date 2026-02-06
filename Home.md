@@ -81,6 +81,10 @@ Creates a new Panel and adds all unconnected inputs to it without using Bundle n
 
 - Automatic Frames labels size
 
+- Reordering inputs by node (in Inputs Options)
+
+- Recursive Panels creation (Group nodes)
+
 # Settings Overview
 
 - Sort nodes by position: Sort selected nodes by their positions respect of each other
@@ -102,6 +106,10 @@ Creates a new Panel and adds all unconnected inputs to it without using Bundle n
 - Follow Links: Nodes navigation following their links
 
 - Set random colors: Frame random coloring
+
+- Panels closed by default: Set new panels closed by default
+
+- Create Panels recursively: Create a Panel as usual, and recreate selected node panels inside of it
 
 
 Designed to integrate seamlessly into Blender’s native node workflow, Magic Bundle Nodes provides a consistent experience across Blender versions while unlocking the full power of Bundle nodes in Blender 5.x.
