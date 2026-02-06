@@ -1,3 +1,10 @@
+# v1.5.0
+
+- Added: "Panels Closed by default". Set new Panels closed by default.
+- Added: "Move Nodes". In Inputs Options panel, now you can move the nodes up and down to organize them.
+- Added: "Create Panels recursively". Enabled, if a selected node is a Group, it will create a Panel as usual, and it will recreate selected node panels inside of it. So at the end, you will end up with an exact copy of the interface, inside a new Panel.
+
+
 # v1.4.0
 
 - Added: "Sort Nodes by Position". When enabled, MBN will sort selected nodes from left to right, and if a node has another one above/below it, from top to bottom.
