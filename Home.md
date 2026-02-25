@@ -85,6 +85,17 @@ Creates a new Panel and adds all unconnected inputs to it without using Bundle n
 
 - Recursive Panels creation (Group nodes)
 
+- Selection of previous Reroute nodes
+
+- Inputs names database for fast renaming
+
+- Recursive Panels creation by Frame nodes hierarchy
+
+- Remove Bundle related nodes relinking to Group Input
+
+- Remove All Bundle related nodes
+
+
 # Settings Overview
 
 - Sort nodes by position: Sort selected nodes by their positions respect of each other
