@@ -1,3 +1,22 @@
+# v1.6.0
+
+- Added: "Create Input Names Database". Each time a user changes an input name in "Input Options", it will be saved in the MBN database. Users can select any of their custom names (from the last icon in each row) and the input will be automatically renamed. The file is created and removed directly with this switch. This also saves significant time.
+- Added: "Max Recent Names". Set the maximum number of recently used input names.
+- Added: "MBN Database Backup". Allows uninstalling MBN without losing the current database and/or copying it to another Blender installation. The backup is created and removed with this switch and updated each time users process inputs. Enable this to save your custom names. While this file exists, MBN will automatically restore it if necessary.
+- Added: "Recursive Frames". Always recreates the exact Frame hierarchy. For example, if you have nodes inside a Frame, and that Frame is inside another Frame, MBN will create Panels following the Frame hierarchy. This overrides "Use Frame Names". "Move Nodes" in Input Options and "Logic Order" do not apply and will not be shown.
+- Added: "Remove Bundle Nodes". Removes each Combine/Separate node, Reroute, and JoinBundle. You will achieve the same result, but without Bundle nodes.
+- Added: "Remove All". Removes each Combine/Separate node, Reroute, JoinBundle, and all related sockets in Group Input. This allows to start the process again from scratch. Inputs on target nodes will take its group value.
+- Added: CTRL + P shortcut for "Random Frame Colors".
+- Added: "Only Selected Frames" option to "Random Frame Colors". If Frames are selected, only those will change their color. Otherwise, it works as before.
+- Added: Next/Previous node name display in "Follow Links" (when input/output has more than 1 link, instead of just a number). When there are many links, buttons will shrink and hide their names, but you can see them in the hover popup.
+- Added: Next/Previous Socket preview in "Follow Links". Now, when you select any socket, both selected and next/previous nodes will be centered without closing MBN panel. 
+- Added: Next/Previous Link preview in "Follow Links". Now, when there are more than 1 link from same input/output socket, and you select one of them, both selected and next/previous nodes will be centered without closing MBN panel. 
+- Added. "Select Reroute Nodes" button. Selects all Reroute nodes linked to any input of active node.
+- Updated: "Recursive Groups" status changed from "Experimental" to "Beta" (I think it works in all situations, but in case of).
+- Fixed: "Recursive Groups" error when processing a linked node tree. Linked node trees are read-only. They can be processed with or without Bundles instead.
+- Fixed: "Recursive Groups" issue where already processed nodes would still create Panels and Bundles.
+- Fixed: "Recursive Groups" not creating Reroutes.
+
 # v1.5.0
 
 - Added: "Panels Closed by default". Set new Panels closed by default.
