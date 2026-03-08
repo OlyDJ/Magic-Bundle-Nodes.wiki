@@ -1,3 +1,9 @@
+# v1.6.1
+
+- Fixed: "Remove Bundle Nodes" leaving some Separate Nodes in the node tree.
+- Fixed: "Remove Bundle Nodes" error in node trees with an Output Bundle socket linked.
+- Fixed: "Remove Bundle Nodes" not removing links in certain situations.
+
 # v1.6.0
 
 - Added: "Create Input Names Database". Each time a user changes an input name in "Input Options", it will be saved in the MBN database. Users can select any of their custom names (from the last icon in each row) and the input will be automatically renamed. The file is created and removed directly with this switch. This also saves significant time.
