@@ -1,3 +1,11 @@
+# v1.6.2
+
+- Fixed: "Create Bundle Nodes" error with drivers.
+- Fixed: "Remove Bundle Nodes" removing all does not remove empty Panels in Group Input.
+- Fixed: "Remove Bundle Nodes" removing all bundles does not remove drivers and keyframes, so adding them again shows error "same keyframe in channelbag".
+- Added: "Position" inputs on "Points" nodes.
+- Removed: "Instance Index" inputs on "Instance On Points" nodes.
+
 # v1.6.1
 
 - Fixed: "Remove Bundle Nodes" leaving some Separate Nodes in the node tree.
