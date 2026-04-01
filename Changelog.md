@@ -1,3 +1,8 @@
+# v1.6.3
+
+- Fixed: "Create Bundle Nodes" with "Recursive Groups". If processing again a Group node (having unlinked inputs), it duplicates previous inputs.
+- Final nodes are now properly centered on mouse cursor (when using "Input Options", there will be a difference based on the cursor location before and after pressing "Ok").  
+
 # v1.6.2
 
 - Fixed: "Create Bundle Nodes" error with drivers.
